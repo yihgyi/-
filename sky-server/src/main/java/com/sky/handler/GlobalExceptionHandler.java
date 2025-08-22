@@ -38,7 +38,7 @@ public class GlobalExceptionHandler {
         String msg= MessageConstant.UNKNOWN_ERROR;
         if(ex.getMessage().contains("Duplicate entry"))
         {
-            msg = ex.getMessage().split(" ")[2]+"已存在";
+            msg = ex.getMessage().split(" ")[2]+"重复添加";
         }
 
         return Result.error(msg);
